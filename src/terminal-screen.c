@@ -2174,7 +2174,7 @@ terminal_screen_drag_data_received (GtkWidget        *widget,
 			if (!utf8_data)
 				return;
 
-			newline = strchr (utf8_data, '\n');
+			newline = strpbrk (utf8_data, "\r\n");
 			if (newline)
 				*newline = '\0';
 
